@@ -1,0 +1,6 @@
+{
+  "name": "TrafficGuard AI",
+  "description": "A high-precision traffic sign recognition system powered by deep learning and Gemini AI. Detect and classify road signs in real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
